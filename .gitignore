@@ -1,0 +1,12 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual envs
+.venv/
+venv/
+
+# Local outputs
+journal_db.json
+entries.csv
+sentiment_trend.png

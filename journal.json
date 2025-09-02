@@ -1,0 +1,58 @@
+[
+    {
+        "date": "2025-08-25 (Monday)",
+        "entry": "Today I felt really happy and relaxed while spending time with my family.",
+        "sentiment": "Positive",
+        "score": 0.8,
+        "analysis": "Your entry reflects positivity and optimism."
+    },
+    {
+        "date": "2025-08-25 (Monday)",
+        "entry": "i love myself alot",
+        "sentiment": "Positive",
+        "score": 0.5,
+        "analysis": "Your entry reflects positivity and optimism."
+    },
+    {
+        "date": "2025-08-25 (Monday)",
+        "entry": "& \"C:/Users/Owner/Documents/AI learning/Day3_AI_Journal/.venv/Scripts/python.exe\" \"c:/Users/Owner/Documents/AI learning/Day3_AI_Journal/journal.py\"",
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "analysis": "Your text feels balanced without strong emotions."
+    },
+    {
+        "date": "2025-08-25 (Monday)",
+        "entry": "life is hard",
+        "sentiment": "Negative",
+        "score": -0.2916666666666667,
+        "analysis": "Your entry reflects negativity or stress."
+    },
+    {
+        "date": "2025-09-02 (Tuesday)",
+        "entry": "& \"C:/Users/Owner/Documents/AI learning/Day3_AI_Journal/.venv/Scripts/python.exe\" \"c:/Users/Owner/Documents/AI learning/Day3_AI_Journal/journal.py\"",
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "analysis": "Your text feels balanced without strong emotions."
+    },
+    {
+        "date": "2025-09-02 (Tuesday)",
+        "entry": "i miss a girl i love alot and she,s not with me anymore",
+        "sentiment": "Positive",
+        "score": 0.5,
+        "analysis": "Your entry reflects positivity and optimism."
+    },
+    {
+        "date": "2025-09-02 (Tuesday)",
+        "entry": "& \"C:/Users/Owner/Documents/AI learning/Day3_AI_Journal/.venv/Scripts/python.exe\" \"c:/Users/Owner/Documents/AI learning/Day3_AI_Journal/journal.py\"",
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "analysis": "Your text feels balanced without strong emotions."
+    },
+    {
+        "date": "2025-09-02 (Tuesday)",
+        "entry": "02-09-2025",
+        "sentiment": "Neutral",
+        "score": 0.0,
+        "analysis": "Your text feels balanced without strong emotions."
+    }
+]
